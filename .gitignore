@@ -1,0 +1,10 @@
+# Never commit credentials
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+# Large or restricted inputs and per-SNP harmonised outcome data
+02_outcomes/
+out/
+*.gz
+harmonised_*.csv
