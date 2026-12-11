@@ -1,0 +1,5 @@
+id.exposure,id.outcome,outcome,exposure,egger_intercept,se,pval
+met-d-Remnant_C,HF_HERMES,HF_HERMES,"Remnant cholesterol (non-HDL, non-LDL -cholesterol) || id:met-d-Remnant_C",0.000537477002315697,0.00268771419870784,0.842310863004732
+met-d-Remnant_C,niHF_HERMES,niHF_HERMES,"Remnant cholesterol (non-HDL, non-LDL -cholesterol) || id:met-d-Remnant_C",0.00365751759169906,0.00269890199413499,0.181448876744337
+met-d-Remnant_C,niHFrEF_HERMES,niHFrEF_HERMES,"Remnant cholesterol (non-HDL, non-LDL -cholesterol) || id:met-d-Remnant_C",0.00721451088121381,0.00878651250182421,0.41549327060155
+met-d-Remnant_C,niHFpEF_HERMES,niHFpEF_HERMES,"Remnant cholesterol (non-HDL, non-LDL -cholesterol) || id:met-d-Remnant_C",0.00337671159406702,0.00821858741275326,0.682928744009978

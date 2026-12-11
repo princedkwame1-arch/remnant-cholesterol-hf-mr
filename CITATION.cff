@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and the original GWAS sources listed in README.md."
+title: "Remnant cholesterol and heart failure: Mendelian randomization analysis code"
+authors:
+  - family-names: Darko
+    given-names: Prince Kwame
+  - family-names: Otchere
+    given-names: Baffour
+  - family-names: Chinnatambi
+    given-names: Christopher
+  - family-names: Costner
+    given-names: Thomas
+  - family-names: Carter
+    given-names: Brennan
+  - family-names: Santana
+    given-names: Eric
+  - family-names: Mehta
+    given-names: Neha
+  - family-names: Abib
+    given-names: Oluwamisimi
+  - family-names: Beeko
+    given-names: Papa
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
