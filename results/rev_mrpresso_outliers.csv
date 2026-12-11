@@ -1,0 +1,4 @@
+outcome,global_p,n_outliers,outliers,corrected_or,distortion_p
+HF_HERMES,<2e-04,3,rs1169292;rs12740374;rs653178,1.12 (1.07-1.18),0.5506
+niHF_HERMES,0.0146,0,"",,
+niHFrEF_HERMES,0.005,2,rs7707394;rs77542162,0.96 (0.82-1.13),0.2208
